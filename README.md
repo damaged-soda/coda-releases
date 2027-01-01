@@ -1,10 +1,10 @@
 # Coda 发布
 
-这里存放 Coda Mac 客户端的正式安装包、后端安装包和 Sparkle 自动更新清单 `appcast.xml`。
+这里存放 Coda Mac 客户端的正式安装包、后端安装包和 Sparkle 自动更新清单 `appcast.xml`。Mac 客户端和后端各自发布：`app-v` 开头的是 Mac 客户端，`v` 开头的是后端。
 
 ## Mac 客户端
 
-- 下载：在 [Releases](https://github.com/damaged-soda/coda-releases/releases) 页面取最新的 `Coda-macOS-universal.zip`。要求 macOS 15 或更新版本。
+- 下载：在 [Releases](https://github.com/damaged-soda/coda-releases/releases) 页面找最新一个 `app-v` 开头的版本，取其中的 `Coda-macOS-universal.zip`。要求 macOS 15 或更新版本。
 - 安装包使用 Developer ID 签名并经 Apple 公证。
 - 更新：已安装的 Coda 每天读取最新 Release 里的 `appcast.xml`，发现新版时提示安装；更新包须带有与 App 内置公钥相符的 EdDSA 签名。
 
@@ -20,7 +20,7 @@ npm i -g https://github.com/damaged-soda/coda-releases/releases/latest/download/
 coda-backend run
 ```
 
-`coda-backend.tgz` 是本仓库正式版 Release 的附件，携带与同版 Mac App 相同的后端。上面的命令从 GitHub 下载 npm 包。
+`coda-backend.tgz` 是本仓库每次发布都带的附件，里面是当时最新的正式版后端。上面的命令从 GitHub 下载 npm 包。
 
 ### 启动与连接
 
